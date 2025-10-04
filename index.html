@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Elvin Hrytsyuk — HTML Resume</title>
+    <!-- here is my favicon -->
+    <link rel="icon" type="image/png" href="Logo.png">
+
+    <style>
+      /* some css why not had some extra time on my hands-page setup */
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: #e8f2ff;
+        background-color: #0b0f14;
+      }
+
+      /*THE Ultimate header */
+      header {
+        position: sticky;
+        top: 0;
+        background-color: #11161d;
+        border-bottom: 1px solid #223042;
+        z-index: 10;
+      }
+      /* the navagtion bar  */
+      .bar {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 10px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      /* left side my logo + name */
+      .left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #e8f2ff;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      .left img {
+        width: 34px;
+        height: 34px;
+        border-radius: 6px;
+      }
+
+      /* the nav links */
+      nav a {
+        color: #a9b8ca;
+        text-decoration: none;
+        padding: 6px 10px;
+        border-radius: 8px;
+      }
+
+      nav a:hover {
+        color: #e8f2ff;
+        background-color: #223042;
+      }
+
+      /* main */
+      .wrap {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 24px 16px 60px;
+      }
+
+      section {
+        margin-top: 30px;
+        scroll-margin-top: 80px;
+      }
+
+      /* card is the the box style */
+      .card {
+        background-color: #11161d;
+        border: 1px solid #223042;
+        border-radius: 12px;
+        padding: 16px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      }
+
+      /* the hero which is the the intro layout */
+      .hero {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        gap: 16px;
+        align-items: center;
+      }
+
+      .hero img {
+        width: 120px;
+        height: 120px;
+        border-radius: 12px;
+        border: 2px solid #223042;
+        object-fit: cover;
+      }
+
+      h1 { margin: 0; font-size: 1.8rem; }
+      h2 { margin: 0 0 10px; font-size: 1.3rem; }
+      .tag { color: #a9b8ca; margin-top: 6px; }
+
+      /* buttons and links */
+      .links {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .btn {
+        text-decoration: none;
+        padding: 8px 12px;
+        border-radius: 8px;
+        font-weight: bold;
+        display: inline-block;
+      }
+
+      .btn.primary {
+        background-color: #18c2a6;
+        color: #00130f;
+      }
+
+      .btn.outline {
+        color: #e8f2ff;
+        border: 1px solid #223042;
+      }
+
+      .btn.outline:hover {
+        border-color: #18c2a6;
+        color: #18c2a6;
+      }
+
+      /* lists */
+      ul.clean {
+        margin: 0;
+        padding-left: 18px;
+      }
+      ul.clean li {
+        margin: 6px 0;
+        color: #a9b8ca;
+      }
+
+      /* pdf preview */
+      .pdf-frame {
+        width: 100%;
+        height: 700px;
+        border: 1px solid #223042;
+        border-radius: 10px;
+        background-color: #0e141b;
+      }
+
+      footer {
+        margin-top: 40px;
+        padding-top: 14px;
+        border-top: 1px dashed #223042;
+        color: #a9b8ca;
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 600px) {
+        .hero {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+        .hero img { margin: 0 auto; }
+        .pdf-frame { height: 500px; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="bar">
+        <!-- logo and the name together love how it looks -->
+        <a href="#top" class="left">
+          <img src="Logo.png" alt="logo">
+          <span>Elvin Hrytsyuk</span>
+        </a>
+
+        <nav>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#resume">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="wrap">
+
+      <section class="card hero">
+        <img src="profile.JPEG" alt="Photo of Elvin Hrytsyuk">
+        <div>
+          <h1>Elvin Hrytsyuk</h1>
+          <p class="tag">Software Developer — Web, Java, Python, SQL</p>
+
+          <div class="links">
+            <a class="btn primary" href="Elvin_Hrytsyuk_Resume.pdf" download>Download Resume (PDF)</a>
+            <a class="btn outline" href="mailto:hrytsyukelvin@gmail.com">Email</a>
+            <a class="btn outline" href="https://github.com/Elvin-code-dev" target="_blank">GitHub</a>
+            <a class="btn outline" href="https://www.linkedin.com/in/elvin-hrytsyuk" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About</h2>
+        <div class="card">
+          <p>I’m a motivated developer who enjoys building clean, responsive web tools and solving problems using Java, Python, SQL, HTML, and CSS. I care about simple, readable code and learning quickly through real projects.</p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="card">
+          <ul class="clean">
+            <li>Java, Python, JavaScript, SQL</li>
+            <li>HTML, CSS, responsive design</li>
+            <li>Git & GitHub, VS Code, IntelliJ</li>
+            <li>Debugging, teamwork, time management</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="card">
+          <ul class="clean">
+            <li><strong>CodePath Online Internship</strong> — coding practice, teamwork, system design</li>
+            <li><strong>Freelance Developer</strong> — small websites and tools, bug fixing, GitHub workflow</li>
+            <li><strong>Unique Construction Works</strong> — tech help and website support for a local business</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <div class="card">
+          <ul class="clean">
+            <li><strong>Green River College</strong> — BAS in Software Development (in progress, Fall 2025)</li>
+            <li><strong>Green River College</strong> — AAS in Software Development (graduated 2025)</li>
+            <li>Courses: Data Structures, Algorithms, Web Dev, Databases</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- had some help from google for this part really wanted to add this -->
+      <section id="resume">
+        <h2>Resume (inline preview)</h2>
+        <div class="card">
+          <iframe class="pdf-frame" src="Elvin_Hrytsyuk_Resume.pdf" title="Elvin Hrytsyuk Resume"></iframe>
+          <p style="color:#a9b8ca;margin-top:10px;">If the PDF doesn’t load, <a href="Elvin_Hrytsyuk_Resume.pdf" target="_blank">open it in a new tab</a> or use the button above.</p>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div class="card">
+          <p><strong>Phone:</strong> <a href="tel:+12532408923">(253) 240-8923</a></p>
+          <p><strong>Email:</strong> <a href="mailto:hrytsyukelvin@gmail.com">hrytsyukelvin@gmail.com</a></p>
+          <p><strong>Links:</strong> <a href="https://github.com/Elvin-code-dev" target="_blank">GitHub</a> · <a href="https://www.linkedin.com/in/elvin-hrytsyuk" target="_blank">LinkedIn</a></p>
+        </div>
+      </section>
+
+      <footer>
+        <p>© <span id="y"></span> Elvin Hrytsyuk — hosted on GitHub Pages</p>
+      </footer>
+    </main>
+
+    <script>
+      // show current year in footer want to keep it updated automatically
+      document.getElementById('y').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
